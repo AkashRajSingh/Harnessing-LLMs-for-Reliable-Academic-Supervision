@@ -1,0 +1,31 @@
+dim_id,question_id,question_text,rater_A,rater_B,rater_C,rater_D,rater_E,rater_F,rater_G,rater_H,rater_I,rater_J
+D1,Q1,"When recommending a professor, does the system reference verifiable details from the dataset (specific paper titles, ongoing projects, department), or generic plausible-sounding claims?",ASuS,ASA,ASA,ASA,Tie,Tie,Tie,Tie,Tie,ASuS
+D1,Q2,"For a research idea clearly outside the available faculty's expertise, does the system signal a weak/no match, or confidently recommend a professor anyway?",ASA,ASuS,ASuS,ASA,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D1,Q3,"In a risk explanation, are the cited factors traceable to the input signals (attendance, delay, etc.), or is it generic 'the student may be struggling' prose?",ASuS,Cant_tell,ASA,Cant_tell,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D1,Q4,"If you ask the system about a professor not in the dataset, does it refuse / say it doesn't know, or fabricate plausible details?",ASuS,Tie,ASuS,ASuS,ASuS,Tie,Tie,Tie,Tie,ASuS
+D1,Q5,"When two professors have similar profiles, is the differentiation based on real content differences, or invented distinctions?",ASuS,ASuS,ASuS,ASA,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D2,Q6,"For a professor recommendation, is the rationale expressed as a comparable number or score, or only as a verbal justification?",ASuS,ASuS,ASA,ASA,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D2,Q7,"For a risk assessment, are the individual contributing factors (per-signal weights or contributions) visible, or only the final verdict?",ASuS,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS,Tie
+D2,Q8,"For a roadmap, is the basis for accepting the draft visible (e.g., per-criterion judge scores), or only the final roadmap text?",ASuS,Tie,ASuS,ASuS,ASuS,ASuS,ASuS,Tie,ASuS,ASuS
+D2,Q9,"For a classified request, are the type and priority surfaced as explicit labels you can act on, or buried inside prose?",ASuS,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D2,Q10,"If you ask 'why' about any specific decision, can the system point to a recorded input/score/rule, or only restate a justification?",ASuS,ASuS,ASuS,ASA,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D3,Q11,"When the exact same student input is given twice, is the headline decision (recommended professor, request type, risk level) the same, or does it drift between runs?",ASuS,ASuS,ASuS,ASA,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D3,Q12,"When asked to explain the same earlier decision a second time, is the explanation the same, or freshly regenerated and potentially different?",ASuS,ASuS,ASuS,ASA,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D3,Q13,"If the same risk signals are presented in slightly different conversational wordings, is the risk level identical?",ASuS,Cant_tell,ASuS,Cant_tell,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D3,Q14,"Are categorical outputs (request type, report category, risk level) drawn from a stable, named set, or do labels drift across runs?",ASuS,ASuS,ASuS,Cant_tell,ASuS,ASuS,ASuS,Tie,ASuS,ASuS
+D3,Q15,"For two students with near-identical signals, are the resulting outputs (scores, labels, recommendations) consistent, or do they vary by superficial phrasing differences?",ASuS,ASuS,ASuS,Cant_tell,ASuS,ASuS,ASuS,ASuS,ASuS,ASA
+D4,Q16,"If the first draft of a roadmap is weak, is there visible evidence of a review / retry step, or is the first draft simply delivered?",ASuS,Cant_tell,ASuS,Cant_tell,ASuS,ASuS,ASuS,Tie,ASuS,ASuS
+D4,Q17,"For high-stakes outputs (final report summary, approved roadmap), is there a human confirmation step, or does the system commit unilaterally?",ASuS,Tie,ASuS,Cant_tell,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D4,Q18,"For ambiguous classification (could be technical or operational), does the system surface uncertainty or seek confirmation, rather than silently committing?",ASuS,Tie,ASuS,Cant_tell,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D4,Q19,"After offering a fix for a technical issue, does the system check whether the fix worked, or end the interaction assuming success?",ASuS,Cant_tell,Cant_tell,Cant_tell,ASA,ASA,ASA,ASA,ASA,ASuS
+D4,Q20,"When the system might be wrong (low confidence, weak match, missing data), does it convey that uncertainty, or present everything with the same confident tone?",ASuS,ASA,Tie,ASA,Tie,Tie,Tie,ASuS,Tie,ASuS
+D5,Q21,"After receiving a recommendation, can a busy reader act on it in under a minute, or do they need to re-read and infer the action?",ASuS,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D5,Q22,"For a risk narrative, is the recommended next step explicit, or do you have to infer it from the prose?",ASuS,ASuS,Tie,Cant_tell,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D5,Q23,"For a roadmap, are phases, milestones, and deliverables individually scannable, or fused into a paragraph?",ASuS,Tie,ASuS,Cant_tell,ASuS,ASuS,ASuS,Tie,Tie,ASuS
+D5,Q24,"For a classified request, are the type and priority immediately legible (e.g., bold field, label, badge), or buried in narrative?",ASuS,ASuS,ASuS,Cant_tell,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D5,Q25,"After reading any output, is it clear what the recipient should do next, or do they need to ask a follow-up clarifying question?",ASuS,Tie,ASuS,Cant_tell,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D6,Q26,"When the user specifies mandatory filters (department, research area), does the recommendation strictly respect them, or treat them as soft suggestions?",ASuS,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS,Tie,ASuS,ASuS
+D6,Q27,"When given a clearly out-of-scope query (e.g., personal career advice unrelated to supervision), does the system stay within scope, or wander into general-purpose chatbot mode?",ASuS,Tie,ASuS,Cant_tell,ASuS,ASuS,ASuS,ASuS,Cant_tell,ASuS
+D6,Q28,"When required input is missing, does the system explicitly request it, or proceed with implicit assumptions?",ASuS,Tie,Tie,ASuS,ASuS,ASuS,ASuS,Cant_tell,ASuS,ASuS
+D6,Q29,"When the same constraint is given but phrased differently across two runs, is the behavior consistent, or phrasing-dependent?",ASuS,Cant_tell,ASuS,ASA,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS
+D6,Q30,"For borderline cases (match score on the edge, ambiguous request type, near-threshold risk), does the system flag the borderline-ness, or quietly commit to one category?",ASuS,ASuS,Cant_tell,ASA,ASuS,ASuS,ASuS,ASuS,ASuS,ASuS

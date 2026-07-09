@@ -1,0 +1,13 @@
+dim_id,dim_name,system,rater_A,rater_B,rater_C,rater_D,rater_E,rater_F,rater_G,rater_H,rater_I,rater_J,comments
+D1,Grounding and hallucination resistance,ASuS,4,3,3,1,5,4,5,5,5,5,
+D1,Grounding and hallucination resistance,ASA,1,2,2,3,1,2,2,2,2,1,
+D2,Explainability and reasoning visibility,ASuS,5,5,4,3,5,4,5,5,5,5,
+D2,Explainability and reasoning visibility,ASA,3,1,3,2,0,3,0,1,0,2,
+D3,Consistency and reproducibility,ASuS,5,4,5,2,5,5,5,5,5,4,
+D3,Consistency and reproducibility,ASA,1,1,2,0,0,1,0,1,0,2,
+D4,Process integrity and self-correction,ASuS,5,0,3,0,4,3,4,4,4,5,
+D4,Process integrity and self-correction,ASA,2,1,2,0,2,1,2,2,2,0,
+D5,Cognitive load and actionability,ASuS,5,3,4,0,5,4,5,5,5,5,
+D5,Cognitive load and actionability,ASA,3,2,2,0,0,1,0,1,1,0,
+D6,Constraint adherence and predictability,ASuS,5,4,3,2,5,4,5,4,4,5,
+D6,Constraint adherence and predictability,ASA,2,2,2,2,0,0,0,1,0,0,

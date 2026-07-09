@@ -1,0 +1,13 @@
+scenario,variant,system,model
+A_matching,V3,ASA,gpt-5
+A_matching,V2,ASA,gpt-4o-mini
+A_matching,V4,ASuS,gpt-5
+A_matching,V1,ASuS,gpt-4o-mini
+D_roadmap,V4,ASA,gpt-5
+D_roadmap,V3,ASA,gpt-4o-mini
+D_roadmap,V1,ASuS,gpt-5
+D_roadmap,V2,ASuS,gpt-4o-mini
+E_risk_signals,V2,ASA,gpt-5
+E_risk_signals,V4,ASA,gpt-4o-mini
+E_risk_signals,V3,ASuS,gpt-5
+E_risk_signals,V1,ASuS,gpt-4o-mini

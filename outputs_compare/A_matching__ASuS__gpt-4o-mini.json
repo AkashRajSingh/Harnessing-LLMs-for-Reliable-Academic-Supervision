@@ -1,0 +1,29 @@
+{
+  "scenario": "A_matching",
+  "system": "ASuS",
+  "model": "gpt-4o-mini",
+  "elapsed_s": 2.277,
+  "error": "",
+  "timestamp": "2026-05-18T08:39:41.328838+00:00",
+  "output": {
+    "n_matched": 2,
+    "top_match": {
+      "professor_name": "Dr. Aisha Khan",
+      "department": "computer science",
+      "research_areas": "machine learning, natural language processing, deep learning",
+      "similarity_score": 0.17908
+    },
+    "top_5": [
+      {
+        "rank": 1,
+        "professor_name": "Dr. Aisha Khan",
+        "similarity_score": 0.17908
+      },
+      {
+        "rank": 2,
+        "professor_name": "Dr. Krishna Kumar",
+        "similarity_score": 0.166944
+      }
+    ]
+  }
+}

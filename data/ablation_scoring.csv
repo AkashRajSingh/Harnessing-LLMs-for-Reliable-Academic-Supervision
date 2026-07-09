@@ -1,0 +1,13 @@
+scenario,variant,rater_A,rater_B,rater_C,rater_D,rater_E
+A_matching,V3,3,2,3,4,4
+A_matching,V2,2,1,2,2,3
+A_matching,V4,5,5,4,5,4
+A_matching,V1,4,4,4,4,4
+D_roadmap,V4,4,3,3,2,3
+D_roadmap,V3,3,1,1,2,2
+D_roadmap,V1,5,5,5,4,5
+D_roadmap,V2,4,4,3,5,5
+E_risk_signals,V2,2,1,2,2,2
+E_risk_signals,V4,1,1,2,1,2
+E_risk_signals,V3,5,5,5,5,5
+E_risk_signals,V1,4,4,3,5,4

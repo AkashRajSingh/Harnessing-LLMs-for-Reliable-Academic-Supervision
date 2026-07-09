@@ -1,0 +1,114 @@
+{
+  "started_at": "2026-05-18T08:37:28.446224+00:00",
+  "cells": [
+    {
+      "scenario": "A_matching",
+      "system": "ASA",
+      "model": "gpt-5",
+      "status": "OK",
+      "error": "",
+      "elapsed_s": 43.244,
+      "file": "A_matching__ASA__gpt-5.json"
+    },
+    {
+      "scenario": "A_matching",
+      "system": "ASA",
+      "model": "gpt-4o-mini",
+      "status": "OK",
+      "error": "",
+      "elapsed_s": 5.716,
+      "file": "A_matching__ASA__gpt-4o-mini.json"
+    },
+    {
+      "scenario": "A_matching",
+      "system": "ASuS",
+      "model": "gpt-5",
+      "status": "OK",
+      "error": "",
+      "elapsed_s": 81.535,
+      "file": "A_matching__ASuS__gpt-5.json"
+    },
+    {
+      "scenario": "A_matching",
+      "system": "ASuS",
+      "model": "gpt-4o-mini",
+      "status": "OK",
+      "error": "",
+      "elapsed_s": 2.277,
+      "file": "A_matching__ASuS__gpt-4o-mini.json"
+    },
+    {
+      "scenario": "D_roadmap",
+      "system": "ASA",
+      "model": "gpt-5",
+      "status": "OK",
+      "error": "",
+      "elapsed_s": 91.144,
+      "file": "D_roadmap__ASA__gpt-5.json"
+    },
+    {
+      "scenario": "D_roadmap",
+      "system": "ASA",
+      "model": "gpt-4o-mini",
+      "status": "OK",
+      "error": "",
+      "elapsed_s": 17.14,
+      "file": "D_roadmap__ASA__gpt-4o-mini.json"
+    },
+    {
+      "scenario": "D_roadmap",
+      "system": "ASuS",
+      "model": "gpt-5",
+      "status": "OK",
+      "error": "",
+      "elapsed_s": 22.497,
+      "file": "D_roadmap__ASuS__gpt-5.json"
+    },
+    {
+      "scenario": "D_roadmap",
+      "system": "ASuS",
+      "model": "gpt-4o-mini",
+      "status": "OK",
+      "error": "",
+      "elapsed_s": 18.624,
+      "file": "D_roadmap__ASuS__gpt-4o-mini.json"
+    },
+    {
+      "scenario": "E_risk_signals",
+      "system": "ASA",
+      "model": "gpt-5",
+      "status": "OK",
+      "error": "",
+      "elapsed_s": 22.813,
+      "file": "E_risk_signals__ASA__gpt-5.json"
+    },
+    {
+      "scenario": "E_risk_signals",
+      "system": "ASA",
+      "model": "gpt-4o-mini",
+      "status": "OK",
+      "error": "",
+      "elapsed_s": 11.582,
+      "file": "E_risk_signals__ASA__gpt-4o-mini.json"
+    },
+    {
+      "scenario": "E_risk_signals",
+      "system": "ASuS",
+      "model": "gpt-5",
+      "status": "OK",
+      "error": "",
+      "elapsed_s": 3.59,
+      "file": "E_risk_signals__ASuS__gpt-5.json"
+    },
+    {
+      "scenario": "E_risk_signals",
+      "system": "ASuS",
+      "model": "gpt-4o-mini",
+      "status": "OK",
+      "error": "",
+      "elapsed_s": 3.956,
+      "file": "E_risk_signals__ASuS__gpt-4o-mini.json"
+    }
+  ],
+  "finished_at": "2026-05-18T08:42:52.850396+00:00"
+}

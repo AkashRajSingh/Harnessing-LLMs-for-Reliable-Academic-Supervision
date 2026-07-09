@@ -1,0 +1,51 @@
+{
+  "scenario": "E_risk_signals",
+  "system": "ASuS",
+  "model": "gpt-4o-mini",
+  "elapsed_s": 3.956,
+  "error": "",
+  "timestamp": "2026-05-18T08:42:52.834645+00:00",
+  "output": {
+    "risk_level": "high",
+    "raw_risk_score": 0.7775,
+    "risk_flags": [
+      "CRITICAL: deadline signal = 0.9",
+      "CRITICAL: submission_delay signal = 0.8571",
+      "WARNING: pending_actions signal = 0.8",
+      "WARNING: activity signal = 0.7333"
+    ],
+    "score_breakdown": {
+      "attendance": {
+        "raw_signal": 0.55,
+        "weight": 0.2,
+        "adjusted_weight": 0.2222,
+        "weighted_score": 0.1222
+      },
+      "deadline": {
+        "raw_signal": 0.9,
+        "weight": 0.25,
+        "adjusted_weight": 0.2778,
+        "weighted_score": 0.25
+      },
+      "submission_delay": {
+        "raw_signal": 0.8571,
+        "weight": 0.2,
+        "adjusted_weight": 0.2222,
+        "weighted_score": 0.1905
+      },
+      "pending_actions": {
+        "raw_signal": 0.8,
+        "weight": 0.15,
+        "adjusted_weight": 0.1667,
+        "weighted_score": 0.1333
+      },
+      "activity": {
+        "raw_signal": 0.7333,
+        "weight": 0.1,
+        "adjusted_weight": 0.1111,
+        "weighted_score": 0.0815
+      }
+    },
+    "risk_reason": "The student's supervision risk level is assessed as high, with a risk score of 0.7775. The top contributing factors to this risk include a critical deadline signal of 0.9 and a critical submission delay signal of 0.8571, along with a warning for pending actions at 0.8. The supervising professor should consider scheduling a meeting with the student to discuss these issues and develop a clear action plan to address the critical deadlines and submission delays."
+  }
+}
